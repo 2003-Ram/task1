@@ -1,13 +1,37 @@
+:root {
+  --bg-dark: #363b41;
+  --bg-card: #2c3036;
+  /* Slightly lighter/darker depending on shadow */
+  --primary-cyan: #00d2d3;
+  /* Cyan/Teal from image */
+  --text-white: #ffffff;
+  --text-muted: #aab0b6;
+  --input-bg: #40454b;
+  --table-header-bg: #ffffff;
+  --table-row-hover: #f9f9f9;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+/* Global Utility Classes */
+
+/* Shared Globals */
+a {
+  text-decoration: none;
 }

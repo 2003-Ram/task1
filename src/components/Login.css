@@ -1,0 +1,118 @@
+/* Login.css */
+.auth-container {
+    width: 350px;
+    background-color: rgba(30, 30, 40, 0.8);
+    /* Dark glass effect */
+    padding: 0;
+    border-radius: 5px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    position: relative;
+    margin: 20px;
+    color: white;
+}
+
+.auth-header {
+    background-color: transparent;
+    text-align: center;
+    padding: 30px 20px 10px;
+}
+
+.auth-header h2 {
+    background-color: var(--primary-cyan);
+    display: inline-block;
+    padding: 10px 40px;
+    border-radius: 2px;
+    margin-top: -30px;
+    /* Pull it up like the tab in the image */
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.auth-avatar {
+    background-color: #40454b;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: #6a717a;
+    border: 4px solid #363b41;
+}
+
+.form-group {
+    padding: 0 30px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.form-group input {
+    width: 100%;
+    background-color: var(--input-bg);
+    border: none;
+    padding: 15px 15px 15px 45px;
+    /* Left padding for icon */
+    color: white;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    outline: none;
+    background-color: #4a5057;
+}
+
+.form-group .icon {
+    position: absolute;
+    left: 45px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6a717a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-footer {
+    padding: 0 30px 30px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--primary-cyan);
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: var(--primary-cyan);
+    border: none;
+    padding: 15px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-radius: 0 0 5px 5px;
+    /* Rounded bottom if full width at bottom */
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #00b5b6;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-container input {
+    margin-right: 5px;
+}
